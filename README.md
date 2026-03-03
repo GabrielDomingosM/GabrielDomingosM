@@ -1,13 +1,40 @@
-### Bom dia, sou o Gabriel 
-<a href="https://www.imagensanimadas.com/cat-linhas-562.htm"><img src="https://www.imagensanimadas.com/data/media/562/linha-imagem-animada-0015.gif" border="0" alt="linha-imagem-animada-0015" /></a>
+# Gabriel Domingos Marques
 
-### Algumas coisas: 
+🎓 Técnico em Informática  
+🎓 Estudante de Engenharia da Computação  
+💼 Estagiário na área de TI  
 
-### Eu estou aprendendo -> <br>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="60" height="60"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original-wordmark.svg" width="60" height="60"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original-wordmark.svg" width="60" height="60" />
-<img src="https://bitrise-steplib-collection.s3.amazonaws.com/steps/install-react-native/assets/icon.svg" width="60" height="60" /> <br>
+---
 
-<a href="https://www.imagensanimadas.com/cat-linhas-562.htm"><img src="https://www.imagensanimadas.com/data/media/562/linha-imagem-animada-0015.gif" border="0" alt="linha-imagem-animada-0015" /></a>
+## 📌 Sobre mim
 
-## Sobre mim:
-Sou Gabriel Domingos Marques, sou técnico em informática.
+Atualmente focado em infraestrutura, redes e sistemas.
+Tenho experiência prática com suporte técnico, Active Directory, redes corporativas e manutenção de computadores.
+
+Estou documentando minha evolução técnica através de projetos da faculdade e laboratórios próprios.
+
+---
+
+## 🚀 Foco atual
+
+- Estruturas de Dados
+- Sistemas Operacionais
+- Linux
+- Active Directory
+- PowerShell
+- Git e versionamento
+
+---
+
+## 📚 Projetos
+
+Aqui você encontrará:
+
+- Projetos acadêmicos
+- Estudos documentados
+- Laboratórios de infraestrutura
+- Scripts e automações
+
+---
+
+📈 Em constante evolução.
