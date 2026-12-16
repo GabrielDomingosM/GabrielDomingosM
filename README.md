@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://bgmstudio.com.br"><img src="assets/site.png" alt="Conheça a BGM Studio" height="36"></a>
   &nbsp;
-  <a href="https://www.instagram.com/bgmstudio.dev/"><img src="assets/instagram.png" alt="Instagram da BGM Studio — @bgmstudio.dev" height="36"></a>
+  <a href="https://www.instagram.com/gabriel._domingos/"><img src="assets/instagram.png" alt="Instagram pessoal — @gabriel._domingos" height="36"></a>
 </p>
 
 ### Olá, eu sou o Gabriel.
@@ -47,5 +47,5 @@ Tenho interesse em hardware, sistemas e infraestrutura. Uso projetos práticos p
   &nbsp;·&nbsp;
   <a href="https://bgmstudio.com.br">BGM Studio</a>
   &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/bgmstudio.dev/">Instagram da BGM</a>
+  <a href="https://www.instagram.com/gabriel._domingos/">Meu Instagram</a>
 </p>
